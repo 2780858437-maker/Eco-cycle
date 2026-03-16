@@ -1,0 +1,7 @@
+{
+  "name": "EcoCycle Connect - UI/UX Design Portfolio",
+  "description": "A sophisticated waste recycling and trading platform designed with professional UI/UX principles, featuring AI-powered waste classification and a comprehensive design documentation system for academic thesis use.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
